@@ -1,0 +1,13 @@
+torch
+pillow
+pandas
+matplotlib
+scikit-learn
+tqdm
+torchvision
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+requests
+python-dotenv

@@ -1,0 +1,116 @@
+# ==========================================================
+#  Python
+# ==========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================================
+#  Virtual environments
+# ==========================================================
+.venv/
+venv/
+env/
+ENV/
+.ENV/
+/.venv
+
+# ==========================================================
+#  Environment & secrets
+# ==========================================================
+.env
+.env.local
+.env.*.local
+.envrc
+
+# ==========================================================
+#  IDE / Editor
+# ==========================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ==========================================================
+#  Jupyter Notebook
+# ==========================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==========================================================
+#  Project: data (datasets, large/binary files)
+# ==========================================================
+/data
+data/
+
+# ==========================================================
+#  Project: model weights & large checkpoints
+# ==========================================================
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.ckpt
+*.onnx
+*.pb
+
+# ==========================================================
+#  Project: training outputs (logs, plots, metrics)
+# ==========================================================
+/output
+output/
+*.log
+uvicorn.log
+uvicorn.err
+*.tensorboard
+runs/
+wandb/
+mlruns/
+
+# ==========================================================
+#  Project: uploaded / user-generated files
+# ==========================================================
+/static/uploads
+static/uploads/
+
+# ==========================================================
+#  OS / temp
+# ==========================================================
+*.tmp
+*.bak
+*.swp
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
