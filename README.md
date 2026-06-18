@@ -8,11 +8,11 @@ Nhận diện biển báo giao thông GTSRB (43 lớp) sử dụng **PyTorch CNN
 .
 ├── fastapi_app.py        # Backend FastAPI - nhận ảnh và trả về dự đoán
 ├── streamlit_app.py      # Frontend Streamlit - UI upload & hiển thị kết quả
-├── .env.example          # Mẫu biến môi trường (commit được)
+├── .env.example          # Mẫu biến môi trường
 ├── .env                  # Biến môi trường local (git-ignored, copy từ .env.example)
 ├── models/
 │   └── best_model.pth    # Trọng số model đã train
-├── data/                 # Dataset (không commit)
+├── data/                 # Dataset
 ├── notebook/             # Jupyter notebook training
 ├── scr/                  # Script phụ trợ
 ├── output/               # Kết quả training
